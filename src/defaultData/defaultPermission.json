@@ -1,0 +1,1203 @@
+[
+  {
+    "_id": "6638eb16075d2286f9354767",
+    "title": "Register Account",
+    "description": "Sign up for a new user account.",
+    "method": "userRegistration",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f9354768",
+    "title": "Log In",
+    "description": "Access your account by logging in.",
+    "method": "userLogin",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f9354769",
+    "title": "Verify Login Code",
+    "description": "Confirm your identity by verifying the OTP received during login.",
+    "method": "verifyLoginOtp",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935476a",
+    "title": "Update Profile",
+    "description": "Edit your account information.",
+    "method": "updateUser",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935476b",
+    "title": "Manage User Account",
+    "description": "Enable or disable a user account.",
+    "method": "disableOrEnableUser",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935476c",
+    "title": "Mobile Log In",
+    "description": "Log in using your mobile device.",
+    "method": "mobileLogin",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935476d",
+    "title": "Add Season",
+    "description": "Create a new season for events or activities.",
+    "method": "addSeason",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "6638eb16075d2286f935476e",
+    "title": "Update Season Details",
+    "description": "Modify details of an existing season.",
+    "method": "updateSeason",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "6638eb16075d2286f935476f",
+    "title": "Toggle Season Availability",
+    "description": "Enable or disable a season.",
+    "method": "disableOrEnableSeason",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "6638eb16075d2286f9354770",
+    "title": "Request File Upload",
+    "description": "Request permission to upload a file.",
+    "method": "requestFileUpload",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "file"
+  },
+  {
+    "_id": "667bd800e62f6d839fb9b71a",
+    "title": "Request File Upload For Mobile",
+    "description": "Request permission to upload profile image by user",
+    "method": "requestFileUploadMobile",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "file"
+  },
+  {
+    "_id": "6638eb16075d2286f9354771",
+    "title": "Add Housemate",
+    "description": "Add a new member to your living arrangement.",
+    "method": "addHousemate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354772",
+    "title": "Update Housemate Information",
+    "description": "Edit details of an existing housemate.",
+    "method": "updateHousemate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354773",
+    "title": "Manage Housemate Status",
+    "description": "Enable or disable a housemate's active status.",
+    "method": "disableOrEnableHousemate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354774",
+    "title": "Update Eviction Status",
+    "description": "Change the eviction status of a housemate.",
+    "method": "updateHousemateEvictionStatus",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354775",
+    "title": "Post Comment",
+    "description": "Submit a new comment or feedback.",
+    "method": "addComment",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "reaction"
+  },
+  {
+    "_id": "6638eb16075d2286f9354776",
+    "title": "Vote for Housemate",
+    "description": "Cast your vote for a particular housemate.",
+    "method": "voteHousemate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "vote"
+  },
+  {
+    "_id": "6638eb16075d2286f9354777",
+    "title": "Add Question",
+    "description": "Create a new question for discussion or voting.",
+    "method": "addQuestion",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f9354778",
+    "title": "Update Question",
+    "description": "Modify an existing question's details.",
+    "method": "updateQuestion",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f9354779",
+    "title": "Publish or Withdraw Question",
+    "description": "Make a question publicly visible or remove it from view.",
+    "method": "publishOrUnpublishQuestion",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+
+  {
+    "_id": "66e9b12198a63997bd10c71d",
+    "title": "UnPublish Question",
+    "description": "Make a question to be invisible or remove it from view.",
+    "method": "UnpublishQuestion",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f935477a",
+    "title": "Enable or Disable Question",
+    "description": "Activate or deactivate a question's availability.",
+    "method": "enableOrDisableQuestion",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f935477b",
+    "title": "View User Profile",
+    "description": "Access detailed information about a user's profile.",
+    "method": "getUserProfile",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935477c",
+    "title": "Get Season Details",
+    "description": "Retrieve detailed information about a specific season.",
+    "method": "getSeasonById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "6638eb16075d2286f935477d",
+    "title": "List All Seasons",
+    "description": "View a list of all seasons.",
+    "method": "getAllSeasons",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "6638eb16075d2286f935477e",
+    "title": "Get Housemate Details",
+    "description": "Obtain detailed information about a specific housemate.",
+    "method": "getHousemateById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f935477f",
+    "title": "List All Housemates",
+    "description": "View a list of all housemates across all living arrangements.",
+    "method": "getAllHousemates",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354780",
+    "title": "List Housemates by Season",
+    "description": "View all housemates associated with a particular season.",
+    "method": "getAllSeasonsHousemates",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354781",
+    "title": "View Comment Details",
+    "description": "Retrieve information about a specific comment.",
+    "method": "getCommentById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "comment"
+  },
+  {
+    "_id": "6638eb16075d2286f9354782",
+    "title": "List All Comments",
+    "description": "Access a list of all comments made.",
+    "method": "getAllComments",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "comment"
+  },
+  {
+    "_id": "6638eb16075d2286f9354783",
+    "title": "View All Votes by Season",
+    "description": "See all votes cast across all seasons.",
+    "method": "getAllSeasonsVotes",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "vote"
+  },
+  {
+    "_id": "6638eb16075d2286f9354784",
+    "title": "View Housemate Votes",
+    "description": "Check the total number of votes for a specific housemate.",
+    "method": "getSingleHousemateVotes",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "vote"
+  },
+  {
+    "_id": "6638eb16075d2286f9354785",
+    "title": "Get Question Details",
+    "description": "Obtain detailed information about a specific question.",
+    "method": "getQuestionById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f9354786",
+    "title": "List All Questions",
+    "description": "Access a complete list of all questions.",
+    "method": "getAllQuestions",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f9354787",
+    "title": "View Published Questions",
+    "description": "See all questions that are currently published.",
+    "method": "getPublishedQuestions",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "question"
+  },
+  {
+    "_id": "6638eb16075d2286f9354788",
+    "title": "Access Housemate Files",
+    "description": "Retrieve files that are associated with housemate.",
+    "method": "getHousematePictures",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "6638eb16075d2286f9354789",
+    "title": "Get File Details",
+    "description": "Obtain information about a specific file.",
+    "method": "getSingleFile",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "file"
+  },
+  {
+    "_id": "6638eb16075d2286f935478a",
+    "title": "Send Invitation",
+    "description": "Issue an invitation to join a platform or event.",
+    "method": "sendInvite",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935478b",
+    "title": "Complete Invitation",
+    "description": "Finalize the acceptance of an invitation.",
+    "method": "completeInvite",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935478c",
+    "title": "Log Out",
+    "description": "Sign out of your account.",
+    "method": "logOut",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "6638eb16075d2286f935478d",
+    "title": "Get Pricing Details",
+    "description": "Retrieve pricing details for a specific item or service.",
+    "method": "getPricingById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "pricing"
+  },
+  {
+    "_id": "6638eb16075d2286f935478e",
+    "title": "List Seasonal Pricing",
+    "description": "View pricing details for all items or services in a given season.",
+    "method": "getPricingBySeason",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "pricing"
+  },
+  {
+    "_id": "6638eb16075d2286f935478f",
+    "title": "Add Subscription",
+    "description": "Subscribe to a service or feature.",
+    "method": "addSubscription",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "subscription"
+  },
+  {
+    "_id": "6638eb16075d2286f9354790",
+    "title": "Initialize Payment",
+    "description": "Start the payment process for a purchase or subscription.",
+    "method": "InitializePayment",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "payment"
+  },
+  {
+    "_id": "6638eb16075d2286f9354791",
+    "title": "View Subscription Details",
+    "description": "Get detailed information about your current subscriptions.",
+    "method": "getSubscriptionById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "subscription"
+  },
+  {
+    "_id": "6638eb16075d2286f9354792",
+    "title": "Set Up Pricing",
+    "description": "Create and configure pricing for services or products.",
+    "method": "addPricing",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "pricing"
+  },
+  {
+    "_id": "6638eb16075d2286f9354793",
+    "title": "List All Subscriptions",
+    "description": "View all your current and past subscriptions.",
+    "method": "getAllSubscriptions",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "subscription"
+  },
+  {
+    "_id": "6638eb16075d2286f9354794",
+    "title": "Verify Transaction",
+    "description": "Confirm the status of a financial transaction.",
+    "method": "verifyTransaction",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "payment"
+  },
+  {
+    "_id": "6638eb16075d2286f9354795",
+    "title": "Create Permission Group",
+    "description": "Establish a new group with specific access permissions.",
+    "method": "createPermissionGroup",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "6638eb16075d2286f9354796",
+    "title": "Update Permission Group",
+    "description": "Modify an existing permission group's settings.",
+    "method": "updatePermissionGroup",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "6638eb16075d2286f9354797",
+    "title": "Get Permission Group Details",
+    "description": "Retrieve detailed information about a specific permission group.",
+    "method": "getPermissionGroupById",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "6638eb16075d2286f9354798",
+    "title": "List All Permission Groups",
+    "description": "View a list of all configured permission groups.",
+    "method": "getAllPermissionGroups",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "6638eb16075d2286f9354799",
+    "title": "View Default Permissions",
+    "description": "Retrieve a list of all default permissions available.",
+    "method": "getAllDefaultPermissions",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "6212d7b0679b4b002e35cfd6",
+    "title": "Update Pricing",
+    "description": "Update pricing configuration.",
+    "method": "updatePricing",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "pricing"
+  },
+  {
+    "_id": "62658db8fc91a6d0c5e8a8cd",
+    "title": "Assign Permission Group",
+    "description": "Assign permission group to a user.",
+    "method": "assignPermissionGroupToUser",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "permission"
+  },
+  {
+    "_id": "62658db8fc91a6d0c5e8a8cc",
+    "title": "Get Staff List",
+    "description": "Retrieve all staff",
+    "method": "getAllStaff",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "6094b4f2d22d1e001f01e5a5",
+    "title": "Reset OTP",
+    "description": "Resend OTP to complete verification checks",
+    "method": "resendOtp",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "5c8c93b859aba5607a4dfae1",
+    "title": "Mobile User Login",
+    "description": "Mobile user login with password",
+    "method": "mobilePasswordLogin",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "663ba52bd99a1bc8b0a084e3",
+    "title": "Retrieve Invited Users",
+    "description": "Retrieving all the invited users",
+    "method": "getAllInvitedMember",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "invite"
+  },
+  {
+    "_id": "663e453d7c82e75719f4167d",
+    "title": "Process Video Upload",
+    "description": "Process Uploaded Video for Streaming",
+    "method": "processUploadVideo",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "Video"
+  },
+  {
+    "_id": "66435212e438941c80e32e07",
+    "title": "Evict House Mate",
+    "description": "Evicting the housemate",
+    "method": "EvictHousemate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "664370d3e438941c80e32e08",
+    "title": "Resend Invite",
+    "description": "Resending Invite",
+    "method": "resendInvite",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": true,
+    "group": "invite"
+  },
+  {
+    "_id": "664745d7b4ba9771be9ffe31",
+    "title": "Complete Password Reset",
+    "description": "Complete Password Reset Flow",
+    "method": "completeResetPassword",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "664746e9b4ba9771be9ffe32",
+    "title": "Reset Password",
+    "description": "Reset Password Request",
+    "method": "resetPassword",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "664b50a49d57380303e744fc",
+    "title": "Dashboard Statistics",
+    "description": "Retrieve All Dashboard Statistics",
+    "method": "DashboardStatistics",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "dashboard"
+  },
+  {
+    "_id": "664cb691464a8b57de4104ff",
+    "title": "Like Or Hate Episode",
+    "description": "Liking or Hating An Episode",
+    "method": "likeOrHate",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "reaction"
+  },
+  {
+    "_id": "664e128118afb460c7d73be4",
+    "title": "Retrieving My Subscription History",
+    "description": "A user retrieving all subscription details",
+    "method": "gettingAllMySubHistory",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "subscription"
+  },
+  {
+    "_id": "664f63d7dd13e7ea3aef2e97",
+    "title": "Retrieving My Season Subscription",
+    "description": "A user retrieving all subscription details for a season",
+    "method": "getMySeasonSubscription",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "subscription"
+  },
+  {
+    "_id": "66509c17dd13e7ea3aef2ea7",
+    "title": "Retrieving Video",
+    "description": "Retrieving view from the platform",
+    "method": "getAllSeasonsVideo",
+    "createdAt": "2024-04-04T14:50:11.404Z",
+    "updatedAt": "2024-04-04T14:50:11.404Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "6654a77bbfc6a01f7bfbcedd",
+    "title": "Play Game",
+    "description": "Play a game",
+    "method": "playGame",
+    "createdAt": "2024-05-28T12:00:00.000Z",
+    "updatedAt": "2024-05-28T12:00:00.000Z",
+    "display": false,
+    "group": "game"
+  },
+  {
+    "_id": "6654a787bfc6a01f7bfbcede",
+    "title": "Get Game Winner",
+    "description": "See who won the game",
+    "method": "getGameWinner",
+    "createdAt": "2024-05-28T12:00:00.000Z",
+    "updatedAt": "2024-05-28T12:00:00.000Z",
+    "display": true,
+    "group": "game"
+  },
+  {
+    "_id": "6654a796bfc6a01f7bfbcedf",
+    "title": "My Winnings",
+    "description": "View your game winnings",
+    "method": "myWinnings",
+    "createdAt": "2024-05-28T12:00:00.000Z",
+    "updatedAt": "2024-05-28T12:00:00.000Z",
+    "display": false,
+    "group": "game"
+  },
+  {
+    "_id": "665eff62eba34235c54bed03",
+    "title": "Couple Housemates",
+    "description": "Couple two housemates together",
+    "method": "coupleHousemates",
+    "createdAt": "2024-06-04T12:00:00.000Z",
+    "updatedAt": "2024-06-04T12:00:00.000Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "665eff76eba34235c54bed04",
+    "title": "Get All Couples",
+    "description": "Retrieve all couples",
+    "method": "getAllCouples",
+    "createdAt": "2024-06-04T12:00:00.000Z",
+    "updatedAt": "2024-06-04T12:00:00.000Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "665eff82eba34235c54bed05",
+    "title": "Get Single Couple ",
+    "description": "Retrieve a couple by their ID",
+    "method": "getCoupleById",
+    "createdAt": "2024-06-04T12:00:00.000Z",
+    "updatedAt": "2024-06-04T12:00:00.000Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "665eff90eba34235c54bed06",
+    "title": "Uncouple Housemates",
+    "description": "Uncouple two housemates",
+    "method": "unCoupleHousemates",
+    "createdAt": "2024-06-04T12:00:00.000Z",
+    "updatedAt": "2024-06-04T12:00:00.000Z",
+    "display": true,
+    "group": "housemate"
+  },
+  {
+    "_id": "666327fc54c8520c07761acc",
+    "title": "Season Statistics",
+    "description": "Get season specific statistics",
+    "method": "SeasonSpecificStatistics",
+    "createdAt": "2024-06-04T12:00:00.000Z",
+    "updatedAt": "2024-06-04T12:00:00.000Z",
+    "display": true,
+    "group": "season"
+  },
+  {
+    "_id": "665eff82eba34235c54bed07",
+    "title": "Add Reply",
+    "description": "Add a reply to a comment",
+    "method": "addReply",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "665eff82eba34235c54bed08",
+    "title": "Get Media Status",
+    "description": "Retrieve the status of the media",
+    "method": "GetMediaStatus",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "665eff82eba34235c54bed09",
+    "title": "Get Media Live URL",
+    "description": "Retrieve the live URL of the media",
+    "method": "GetMediaLiveURL",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "666c5aa49ea34dc3a51b7e6e",
+    "title": "Get All Replies",
+    "description": "Retrieve list of paginated replies",
+    "method": "getAllReplies",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "reply"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9f8",
+    "title": "Like Comment",
+    "description": "Express your approval of a comment.",
+    "method": "likeComment",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "comment"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9f9",
+    "title": "Unlike Comment",
+    "description": "Remove your approval from a comment.",
+    "method": "unlikeComment",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "comment"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9fa",
+    "title": "Dislike Comment",
+    "description": "Express your disapproval of a comment.",
+    "method": "dislikeComment",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "comment"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9fb",
+    "title": "Un Dislike Comment",
+    "description": "Remove your disapproval from a comment.",
+    "method": "unDislikeComment",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "comment"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9fc",
+    "title": "Like Reply",
+    "description": "Express your approval of a reply.",
+    "method": "likeReply",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "reply"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9fd",
+    "title": "Unlike Reply",
+    "description": "Remove your approval from a reply.",
+    "method": "unlikeReply",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "reply"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9fe",
+    "title": "Dislike Reply",
+    "description": "Express your disapproval of a reply.",
+    "method": "dislikeReply",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "reply"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0e9ff",
+    "title": "Un Dislike Reply",
+    "description": "Remove your disapproval from a reply.",
+    "method": "unDislikeReply",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "reply"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0ea00",
+    "title": "Like Video",
+    "description": "Express your approval of a video.",
+    "method": "likeVideo",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0ea01",
+    "title": "Unlike Video",
+    "description": "Remove your approval from a video.",
+    "method": "unlikeVideo",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0ea02",
+    "title": "Dislike Video",
+    "description": "Express your disapproval of a video.",
+    "method": "dislikeVideo",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0ea03",
+    "title": "Un Dislike Video",
+    "description": "Remove your disapproval from a video.",
+    "method": "unDislikeVideo",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "66700804c5d9065eb08d7e90",
+    "title": "Create Live Stream",
+    "description": "Permission to initialize live streaming.",
+    "method": "createLiveStream",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "stream"
+  },
+  {
+    "_id": "6671488730e27ba70aa7019c",
+    "title": "Start Live Stream",
+    "description": "Permission to start live streaming.",
+    "method": "startLiveStream",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "stream"
+  },
+  {
+    "_id": "66705b83c5d9065eb08d7eaf",
+    "title": "Getting A Video By ID",
+    "description": "Retrieving video by ID.",
+    "method": "getVideoById",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "6672a919e29198724eac43fc",
+    "title": "Get All Premium Seasons Video",
+    "description": "Retrieve all premium seasons videos.",
+    "method": "getAllPremiumSeasonsVideo",
+    "createdAt": "2024-06-18T12:00:00.000Z",
+    "updatedAt": "2024-06-18T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "648dfc9c3bcd4a1a92c0ea04",
+    "title": "Get All Freemium Seasons Video",
+    "description": "Retrieve all freemium seasons videos.",
+    "method": "getAllFreemiumSeasonsVideo",
+    "createdAt": "2024-06-18T12:00:00.000Z",
+    "updatedAt": "2024-06-18T12:00:00.000Z",
+    "display": false,
+    "group": "video"
+  },
+  {
+    "_id": "66715ca630e27ba70aa7019f",
+    "title": "Stop Live Stream",
+    "description": "Permission to stop live streaming.",
+    "method": "stopLiveStream",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "stream"
+  },
+  {
+    "_id": "66716eae30e27ba70aa701a5",
+    "title": "Get Reaction For Comment",
+    "description": "Retrieve reactions for a specific comment.",
+    "method": "getReactionForComment",
+    "createdAt": "2024-06-18T12:00:00.000Z",
+    "updatedAt": "2024-06-18T12:00:00.000Z",
+    "display": true,
+    "group": "comment"
+  },
+  {
+    "_id": "66716ebd30e27ba70aa701a6",
+    "title": "Get Reaction For Reply",
+    "description": "Retrieve reactions for a specific reply.",
+    "method": "getReactionForReply",
+    "createdAt": "2024-06-18T12:00:00.000Z",
+    "updatedAt": "2024-06-18T12:00:00.000Z",
+    "display": true,
+    "group": "reply"
+  },
+  {
+    "_id": "66716eec30e27ba70aa701a7",
+    "title": "Get Reaction For Video",
+    "description": "Retrieve reactions for a specific video.",
+    "method": "getReactionForVideo",
+    "createdAt": "2024-06-18T12:00:00.000Z",
+    "updatedAt": "2024-06-18T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "6672a87ae29198724eac43f9",
+    "title": "Getting A Video By ID Dashboard",
+    "description": "Retrieving video by ID for Dashboard.",
+    "method": "getVideoByIdDashboard",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "6672c09be29198724eac43fe",
+    "title": "Super Admin Specific Configuration",
+    "description": "This enable the super admin to configure life service base url.",
+    "method": "SuperAdminConfiguration",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "configuration"
+  },
+  {
+    "_id": "66730c88e5aeb9a34074ed53",
+    "title": "Retrieve Live Stream URL",
+    "description": "Getting live url for the current live stream",
+    "method": "RetrieveCurrentLiveStream",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "stream"
+  },
+  {
+    "_id": "66740bdac79fb96294210e9e",
+    "title": "Retrieve all live streams",
+    "description": "Getting all live stream from the system",
+    "method": "getAllLiveStreams",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "stream"
+  },
+  {
+    "_id": "667478c8b3857a6b2bad1804",
+    "title": "Retrieve Live Stream URL For Mobile",
+    "description": "Retrieve current live streams for mobile",
+    "method": "RetrieveCurrentLiveStreamMobile",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "stream"
+  },
+  {
+    "_id": "667560844cedd5f58db6c57a",
+    "title": "Get Current Season's Housemate",
+    "description": "Retrieve the list of current season's housemate",
+    "method": "getCurrentSeasonHousemate",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "season"
+  },
+  {
+    "_id": "667575a34cedd5f58db6c586",
+    "title": "Add Live Comment",
+    "description": "Commenting on live stream",
+    "method": "addLiveComment",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "stream"
+  },
+  {
+    "_id": "667575a34cedd5f58db6c586",
+    "title": "Get All Live Comments",
+    "description": "Retrieve live comment for streams",
+    "method": "getAllLiveComments",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "stream"
+  },
+  {
+    "_id": "6676e8f81e1e0017c6cabba3",
+    "title": "Get Published Questions For Dashboard",
+    "description": "Retrieve Published Questions on the Dashboard",
+    "method": "getPublishedQuestionsDashboard",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "game"
+  },
+  {
+    "_id": "6679815c805b961d0dbbee7a",
+    "title": "Update user's permission and role",
+    "description": "Edit the user's permission group and role",
+    "method": "updateUserRoleAndPermission",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "6679899b805b961d0dbbee80",
+    "title": "Pricing Change Logs",
+    "description": "Logging the changes in price configuration",
+    "method": "getPricingChangeLogs",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "pricing"
+  },
+  {
+    "_id": "667aa9639af1aab364ec0b9f",
+    "title": "Delete Account",
+    "description": "User been able to delete his or her account.",
+    "method": "deleteUser",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "account"
+  },
+  {
+    "_id": "667ac3429af1aab364ec0ba1",
+    "title": "Get Single User",
+    "description": "Retrieving Single User's Information",
+    "method": "getUserById",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "account"
+  },
+  {
+    "_id": "668298ca354e1aa1478c3a21",
+    "title": "Update App Build Version",
+    "description": "Update app version for ios and android plaform",
+    "method": "createOrUpdateAppVersion",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "app"
+  },
+  {
+    "_id": "668298de354e1aa1478c3a22",
+    "title": "Retrieve App Latest Version",
+    "description": "Retrieving app latest build version",
+    "method": "getCurrentAppVersion",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": false,
+    "group": "app"
+  },
+  {
+    "_id": "6682a173354e1aa1478c3a23",
+    "title": "Retrieve All Version",
+    "description": "Retrieving list of app versions",
+    "method": "getAllVersion",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "app"
+  },
+  {
+    "_id": "66dca40b3d4aa2f29c4bd204",
+    "title": "Video Processing",
+    "description": "Retry Video Processing",
+    "method": "retryVideoProcessing",
+    "createdAt": "2024-06-11T12:00:00.000Z",
+    "updatedAt": "2024-06-11T12:00:00.000Z",
+    "display": true,
+    "group": "video"
+  },
+  {
+    "_id": "66e9ad4098a63997bd10c71c",
+    "title": "Check Password with 2FA",
+    "description": "Verifying password using Two-Factor Authentication",
+    "method": "CheckPassword2FA",
+    "createdAt": "2024-09-17T14:50:11.404Z",
+    "updatedAt": "2024-09-17T14:50:11.404Z",
+    "display": false,
+    "group": "authentication"
+  }
+]
